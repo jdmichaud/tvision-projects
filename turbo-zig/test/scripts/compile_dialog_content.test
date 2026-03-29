@@ -1,0 +1,13 @@
+# Test: Compile dialog shows correct content
+# F9 without a project shows "No project open" error
+wait 300
+key f9
+wait 1000
+# Error dialog should show "No project open"
+assert-text 9 23 "No project open."
+key enter
+wait 300
+# After dismissing, menu bar is intact
+assert-text 0 2 "File"
+key alt-x
+wait 200

@@ -1,0 +1,25 @@
+# Test: hello example
+# Verifies: initial render, menu open, dialog open, dialog close, exit
+
+# Initial desktop with menu bar and status line
+wait 500
+screenshot initial
+
+# Open the Hello menu via Alt-H
+key alt-h
+wait 300
+screenshot menu-open
+
+# Select Greeting (G key)
+key g
+wait 300
+screenshot greeting-dialog
+
+# Close dialog with Escape
+key escape
+wait 300
+screenshot dialog-closed
+
+# Exit with Alt-X
+key alt-x
+wait 200

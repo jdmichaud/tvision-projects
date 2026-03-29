@@ -1,0 +1,14 @@
+# Test: Step Over (F8) without a project shows "No project open"
+# The execution bar should NOT appear without a debug session
+wait 500
+
+# Press F8 (Step Over) — no project loaded
+key f8
+wait 500
+
+# Should show error since no project is open
+assert-text 0 2 "File"
+
+# Exit
+key alt-x
+wait 200

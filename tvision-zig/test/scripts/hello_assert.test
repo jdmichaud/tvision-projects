@@ -1,0 +1,32 @@
+# Assert-mode test for hello example (single app, no C++ reference needed)
+
+wait 500
+
+# Check status line
+assert-text 24 1 "Alt-X"
+
+# Open Hello menu
+key alt-h
+wait 300
+
+# Menu items visible
+assert-text 2 3 "Greeting..."
+assert-text 4 3 "Exit"
+
+# Open greeting dialog
+key g
+wait 500
+
+# Button labels (found empirically)
+assert-text 8 43 "Terrific"
+assert-text 12 44 "Lousy"
+assert-text 14 44 "Cancel"
+
+# Static text
+assert-text 11 28 "How are you?"
+
+# Close and exit
+key escape
+wait 200
+key alt-x
+wait 200

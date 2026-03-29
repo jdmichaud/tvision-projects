@@ -1,0 +1,19 @@
+# Test: F1 opens Help dialog
+wait 500
+
+key f1
+wait 500
+
+# Help dialog title at row 3
+assert-text 3 33 "Turbo Zig Help"
+
+# Content
+assert-text 5 12 "Turbo Zig - A Zig IDE"
+assert-text 7 12 "File:"
+
+# Close
+key enter
+wait 200
+assert-text 0 2 "File"
+key alt-x
+wait 200

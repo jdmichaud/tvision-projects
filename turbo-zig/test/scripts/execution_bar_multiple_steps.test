@@ -1,0 +1,22 @@
+# Test: Multiple debug actions without a session — no crash
+wait 500
+
+# F7 (Trace Into) — triggers "No project open" dialog
+key f7
+wait 300
+key enter
+wait 200
+
+# F8 (Step Over) — same
+key f8
+wait 300
+key enter
+wait 200
+
+# Menu bar should still be intact after dismissing dialogs
+assert-text 0 2 "File"
+assert-text 0 8 "Run"
+assert-text 0 31 "Debug"
+
+key alt-x
+wait 200

@@ -1,0 +1,41 @@
+# Assert-mode test for DOS Shell and menus (issues 2, 5)
+
+wait 500
+
+# Open File menu
+key alt-f
+wait 300
+assert-text 2 6 "Open..."
+assert-text 3 6 "Change Dir..."
+assert-text 5 6 "DOS Shell"
+assert-text 7 6 "Exit"
+
+# Close menu
+key escape
+wait 200
+
+# Open Options menu
+key alt-o
+wait 300
+assert-text 2 21 "Mouse..."
+assert-text 3 21 "Colors..."
+assert-text 4 21 "Background..."
+assert-text 6 21 "Save desktop"
+assert-text 7 21 "Retrieve desktop"
+
+# Close menu
+key escape
+wait 200
+
+# Open system menu and check Event Viewer
+click 2 1
+wait 300
+assert-text 9 3 "Event Viewer"
+
+# Close menu
+key escape
+wait 200
+
+# Exit
+key alt-x
+wait 200

@@ -1,0 +1,14 @@
+# Verify the menu bar contains all expected menus
+wait 500
+
+# Check menu bar titles (row 0) — tvision adds a leading space before each title
+assert-text 0 2 "File"
+assert-text 0 8 "Run"
+assert-text 0 13 "Compile"
+assert-text 0 22 "Options"
+assert-text 0 31 "Debug"
+assert-text 0 38 "Break/Watch"
+
+# Exit
+key alt-x
+wait 200

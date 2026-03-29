@@ -1,0 +1,14 @@
+# Verify Debug menu items
+wait 500
+
+key alt-d
+wait 300
+
+assert-text 2 32 "Evaluate"
+assert-text 3 32 "Call Stack"
+assert-text 4 32 "Find Procedure"
+
+key escape
+wait 200
+key alt-x
+wait 200

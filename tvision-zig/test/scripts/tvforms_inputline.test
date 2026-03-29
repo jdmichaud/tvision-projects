@@ -1,0 +1,19 @@
+# Assert-mode test for dialog controls (issue 3)
+
+wait 500
+assert-text 0 2 "File"
+
+# Open form via F3
+key f3
+wait 500
+
+# Field labels inside the Phone Directory dialog
+assert-text 5 6 "Name:"
+assert-text 7 6 "Company:"
+assert-text 9 6 "Phone:"
+
+# Cancel and exit
+key escape
+wait 200
+key alt-x
+wait 200

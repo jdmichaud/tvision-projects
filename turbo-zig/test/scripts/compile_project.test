@@ -1,0 +1,15 @@
+# Test: Load a project, compile with F9, dismiss with Escape
+wait 300
+key f3
+wait 300
+type test/fixtures/hello_project/src/main.zig
+key enter
+wait 2000
+key f9
+wait 3000
+# Press Escape to close the compile dialog
+key escape
+wait 300
+assert-text 0 2 "File"
+key alt-x
+wait 200

@@ -1,0 +1,18 @@
+# Test: Debug > Evaluate opens Evaluate/Modify dialog
+wait 500
+
+key alt-d
+wait 300
+key e
+wait 500
+
+# Dialog should appear with title and fields
+assert-text 5 32 "Evaluate/Modify"
+assert-text 7 12 "Expression:"
+
+# Close
+key escape
+wait 200
+assert-text 0 2 "File"
+key alt-x
+wait 200

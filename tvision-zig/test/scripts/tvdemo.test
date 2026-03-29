@@ -1,0 +1,92 @@
+# Test: tvdemo example
+# Verifies: menu navigation, puzzle, calculator, about dialog, mouse dialog
+
+# Initial desktop
+wait 500
+screenshot initial
+
+# Open system menu (click on the diamond)
+click 2 1
+wait 300
+screenshot system-menu
+
+# Close menu with Escape
+key escape
+wait 200
+
+# Open About dialog via the system menu
+click 2 1
+wait 200
+key a
+wait 300
+screenshot about-dialog
+
+# Close About with Enter
+key enter
+wait 200
+screenshot about-closed
+
+# Open Puzzle: system menu > Puzzle
+click 2 1
+wait 200
+key p
+wait 300
+screenshot puzzle-open
+
+# Move a tile with arrow key
+key down
+wait 200
+screenshot puzzle-moved
+
+# Close puzzle with Alt-F3 (close window)
+key alt-f3
+wait 200
+
+# Open Calculator: system menu > Calculator
+click 2 1
+wait 200
+key c
+wait 300
+screenshot calculator-open
+
+# Press some calculator buttons via keyboard
+key 5
+wait 100
+key +
+wait 100
+key 3
+wait 100
+key =
+wait 200
+screenshot calculator-result
+
+# Close calculator
+key escape
+wait 200
+
+# Open File menu
+key alt-f
+wait 300
+screenshot file-menu
+
+# Close menu
+key escape
+wait 200
+
+# Open Options menu
+key alt-o
+wait 300
+screenshot options-menu
+
+# Select Mouse dialog
+key m
+wait 300
+screenshot mouse-dialog
+
+# Close mouse dialog
+key escape
+wait 200
+
+# Exit
+key alt-x
+wait 200

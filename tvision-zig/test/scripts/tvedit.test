@@ -1,0 +1,31 @@
+# Test: tvedit example
+# Verifies: initial render, file open dialog, window management
+
+# Initial desktop
+wait 500
+screenshot initial
+
+# Open File menu
+key alt-f
+wait 300
+screenshot file-menu
+
+# Close menu
+key escape
+wait 200
+
+# Open a new editor with Ctrl-N (or via menu)
+key alt-f
+wait 200
+key n
+wait 300
+screenshot new-editor
+
+# Type some text
+type Hello from Zig!
+wait 200
+screenshot typed-text
+
+# Exit (Alt-X) - should close without save prompt due to editorSetDefaultDialog
+key alt-x
+wait 300

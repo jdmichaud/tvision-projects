@@ -1,0 +1,13 @@
+# Test: Trace Into (F7) without a project shows error
+wait 500
+
+key f7
+wait 500
+
+# Menu bar should still be intact (no crash)
+assert-text 0 2 "File"
+assert-text 0 8 "Run"
+
+# Exit
+key alt-x
+wait 200

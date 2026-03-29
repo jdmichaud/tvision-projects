@@ -1,0 +1,17 @@
+.{
+    .fingerprint = 0x27be402b54a1505c,
+    .name = .turbo_zig,
+    .version = "0.1.0",
+    .minimum_zig_version = "0.14.0",
+    .dependencies = .{
+        .tvision_zig = .{
+            .path = "../tvision-zig",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "test",
+    },
+}

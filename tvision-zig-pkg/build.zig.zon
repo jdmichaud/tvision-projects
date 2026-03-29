@@ -1,0 +1,16 @@
+.{
+    .fingerprint = 0xbaf1144cb2bcce9b,
+    .name = .tvision,
+    .version = "2.0.0-1",
+    .minimum_zig_version = "0.14.0",
+    .dependencies = .{
+        .tvision = .{
+            .url = "https://github.com/magiblot/tvision/archive/85aaeca0999c8b53006c556ccda063f143d259ca.tar.gz",
+            .hash = "N-V-__8AAAkzJQA5yPmD0j-22As43ai3aeBeXZsAhIVkOc-b",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+    },
+}

@@ -1,0 +1,20 @@
+# Test: F3 opens a file dialog with "Load file" title
+wait 500
+
+# Press F3 to open file load dialog
+key f3
+wait 500
+
+# The file dialog should appear with title "Load file"
+assert-text 3 35 "Load file"
+
+# Cancel the dialog
+key escape
+wait 300
+
+# Back to desktop — menus should still work
+assert-text 0 2 "File"
+
+# Exit
+key alt-x
+wait 200

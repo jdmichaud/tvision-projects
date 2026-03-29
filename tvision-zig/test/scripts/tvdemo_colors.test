@@ -1,0 +1,57 @@
+# Test: tvdemo color dialog
+# Verifies the Options > Colors dialog renders identically to C++
+
+# Let the app initialize
+wait 500
+screenshot initial
+
+# Open Options menu
+key alt-o
+wait 300
+screenshot options-menu
+
+# Select Colors
+key c
+wait 500
+screenshot color-dialog
+
+# Navigate color groups with arrow keys
+key down
+wait 200
+screenshot color-group-2
+
+key down
+wait 200
+screenshot color-group-3
+
+# Switch to the color selector pane (Tab)
+key tab
+wait 200
+screenshot color-selector
+
+# Move around in the color grid
+key right
+wait 100
+key right
+wait 100
+key down
+wait 200
+screenshot color-moved
+
+# Press Tab to go to OK button
+key tab
+wait 100
+key tab
+wait 100
+key tab
+wait 200
+screenshot color-ok-focused
+
+# Cancel the dialog
+key escape
+wait 300
+screenshot color-closed
+
+# Exit
+key alt-x
+wait 200

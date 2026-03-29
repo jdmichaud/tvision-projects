@@ -1,0 +1,32 @@
+# Assert-mode test for editor introspection APIs (issue 4)
+# Tests: open file, check editor content, verify cursor position
+
+wait 500
+
+# Check initial state - menu bar visible
+assert-text 0 2 "File"
+
+# Open a new editor via File > New
+key alt-f
+wait 300
+assert-text 3 3 "New"
+key n
+wait 500
+
+# Editor window should be open with title "Untitled"
+# Type some text to verify the editor works
+type Line one
+key enter
+type Line two
+key enter
+type Line three
+wait 300
+
+# Verify typed text is visible in the editor
+assert-text 2 1 "Line one"
+assert-text 3 1 "Line two"
+assert-text 4 1 "Line three"
+
+# Exit
+key alt-x
+wait 200

@@ -1,0 +1,13 @@
+# Verify Compile menu items
+wait 500
+
+key alt-c
+wait 300
+
+assert-text 2 14 "Compile"
+assert-text 3 14 "Make"
+
+key escape
+wait 200
+key alt-x
+wait 200

@@ -1,0 +1,13 @@
+# Test: Program Reset (Ctrl-F2) without a debug session — no crash
+wait 500
+
+# Ctrl-F2 = Program Reset
+key ctrl-f2
+wait 500
+
+# Should still be alive — menu bar intact
+assert-text 0 2 "File"
+
+# Exit
+key alt-x
+wait 200

@@ -1,0 +1,19 @@
+# Test: File > New opens an editor window
+wait 500
+
+# Open new editor via menu
+key alt-f
+wait 300
+key n
+wait 500
+
+# An editor window should appear with a title like "NONAME00.PAS" or similar
+# The menu bar should still be visible at row 0
+assert-text 0 2 "File"
+
+# The status line should still be at row 24
+assert-text 24 1 "F1"
+
+# Exit
+key alt-x
+wait 200

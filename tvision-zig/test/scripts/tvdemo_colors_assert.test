@@ -1,0 +1,42 @@
+# Assert-mode test for tvdemo color dialog (no C++ reference needed)
+
+wait 500
+
+# Open Options menu
+key alt-o
+wait 300
+
+# Check Options menu items
+assert-text 2 21 "Mouse..."
+assert-text 3 21 "Colors..."
+assert-text 4 21 "Background..."
+
+# Select Colors
+key c
+wait 500
+
+# Color dialog should be open - check group names
+# The group list is in the left panel of the color dialog
+assert-text 6 13 "Desktop"
+assert-text 7 13 "Menus"
+assert-text 8 13 "Dialogs/Calc"
+assert-text 9 13 "Viewer"
+assert-text 10 13 "Puzzle"
+assert-text 11 13 "Calendar"
+assert-text 12 13 "Ascii table"
+
+# Navigate down to Menus
+key down
+wait 200
+
+# Navigate to Dialogs/Calc
+key down
+wait 200
+
+# Cancel
+key escape
+wait 300
+
+# Exit
+key alt-x
+wait 200

@@ -1,0 +1,16 @@
+# Verify Options menu items
+wait 500
+
+key alt-o
+wait 300
+
+assert-text 2 23 "Compiler"
+assert-text 3 23 "Linker"
+assert-text 4 23 "Environment"
+assert-text 5 23 "Directories"
+assert-text 6 23 "Parameters"
+
+key escape
+wait 200
+key alt-x
+wait 200

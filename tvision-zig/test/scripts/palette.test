@@ -1,0 +1,28 @@
+# Test: palette example
+# Verifies: initial render, about dialog, palette window
+
+# Initial desktop
+wait 500
+screenshot initial
+
+# Click About menu item
+click 5 1
+wait 200
+key a
+wait 300
+screenshot about-dialog
+
+# Close about
+key enter
+wait 200
+
+# Open palette view
+click 5 1
+wait 200
+key p
+wait 300
+screenshot palette-window
+
+# Close window
+key alt-x
+wait 200

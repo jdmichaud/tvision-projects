@@ -1,0 +1,27 @@
+# Test: Toggle Breakpoint (Ctrl-F8) WITH an open editor window
+# Should attempt to toggle a breakpoint (which requires a debug session)
+wait 500
+
+# Open a new editor window first
+key alt-f
+wait 300
+key n
+wait 500
+
+# Now press Ctrl-F8 — editor is focused but no debug session
+key ctrl-f8
+wait 500
+
+# Should show "No project open" error (no project detected from new unnamed file)
+# Or it might proceed further — verify no crash
+assert-text 0 2 "File"
+
+# Close any dialog
+key enter
+wait 200
+key escape
+wait 200
+
+# Exit
+key alt-x
+wait 200

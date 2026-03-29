@@ -1,0 +1,22 @@
+# Verify File menu items
+wait 500
+
+# Open File menu
+key alt-f
+wait 300
+
+# Check File menu items
+assert-text 2 3 "Load"
+assert-text 3 3 "New"
+assert-text 4 3 "Save"
+assert-text 5 3 "Save all"
+assert-text 7 3 "OS Shell"
+assert-text 8 3 "Quit"
+
+# Close menu
+key escape
+wait 200
+
+# Exit
+key alt-x
+wait 200
